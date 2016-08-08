@@ -26,6 +26,10 @@ When students participate in a class, or activity, during which they are graded,
 
 Students can take different subjects. For example, MindLeaps students in Kigali take Dance and Basic IT.
 
+### Notes
+
+Teachers notes for a student in a given session.
+
 ### Grades
 
 These are grades that the students receive during their activities. MindLeaps grades students on a scale of 1 to 7 for every skill.
