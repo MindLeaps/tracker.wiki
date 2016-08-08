@@ -28,7 +28,7 @@ Students can take different subjects. For example, MindLeaps students in Kigali 
 
 ### Notes
 
-Teachers notes for a student in a given session.
+Teachers notes for a student in a given session. *This might not be related to a session but to a student, still undecided*
 
 ### Grades
 
