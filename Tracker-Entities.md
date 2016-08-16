@@ -1,6 +1,6 @@
 The following diagram describes the entities used in Tracker Core.
 
-![Tracker Entity Diagram](https://lh4.googleusercontent.com/_JH2a0unffhshl-gyn9a0V51_CQyn_Gw0lI2AcinHVDzurFisZJQKK4tlCnpnnt25kYdFhkND326qUw=w1366-h644-rw)
+![Tracker Entity Diagram](images/Tracker_Entity_Diagram.png)
 
 ### Organizations
 
